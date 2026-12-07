@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="hi-Latn"><head><meta charset="utf-8">
+<script>try{if(JSON.parse(localStorage.getItem("fv_th"))=="dark")document.documentElement.dataset.theme="dark"}catch(e){}</script>
+<meta name="description" content="FitVerse: 20 exercises ki 2D aur 3D animation, GPS run tracker (km, pace, calories), BMI calculator aur AI fitness coach. Free, Hindi aur Hinglish mein.">
+<meta name="robots" content="index,follow">
+<meta name="theme-color" content="#15803d">
+<meta property="og:type" content="website"><meta property="og:site_name" content="FitVerse">
+<meta property="og:title" content="FitVerse: Exercise Guide, GPS Run Tracker aur AI Coach">
+<meta property="og:description" content="Exercise animation, GPS run tracker, BMI aur AI fitness coach, sab ek jagah.">
+<meta name="twitter:card" content="summary">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>FitVerse: Exercise Guide, GPS Run Tracker &amp; AI Coach</title>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"FitVerse","applicationCategory":"HealthApplication","operatingSystem":"Any","browserRequirements":"Requires JavaScript and a modern browser","inLanguage":"hi","description":"Exercise animation (2D aur 3D), GPS run tracker, BMI aur calorie calculator, workout log aur AI fitness coach.","featureList":["20 exercises with 2D and 3D animation","GPS run tracker with distance, pace, speed and calories","BMI and daily calorie calculator","Workout log","AI fitness coach"],"offers":{"@type":"Offer","price":"0","priceCurrency":"INR"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"ItemList","name":"FitVerse exercise library","itemListElement":[{"@type":"ListItem","position":1,"name":"Bench Press"},{"@type":"ListItem","position":2,"name":"Bent-over Row"},{"@type":"ListItem","position":3,"name":"Bicep Curl"},{"@type":"ListItem","position":4,"name":"Butt Kicks"},{"@type":"ListItem","position":5,"name":"Crunch"},{"@type":"ListItem","position":6,"name":"Deadlift"},{"@type":"ListItem","position":7,"name":"Front Raise"},{"@type":"ListItem","position":8,"name":"Glute Bridge"},{"@type":"ListItem","position":9,"name":"Good Morning"},{"@type":"ListItem","position":10,"name":"High Knees"},{"@type":"ListItem","position":11,"name":"Leg Raise"},{"@type":"ListItem","position":12,"name":"Lunge"},{"@type":"ListItem","position":13,"name":"Mountain Climber"},{"@type":"ListItem","position":14,"name":"Overhead Triceps Extension"},{"@type":"ListItem","position":15,"name":"Plank"},{"@type":"ListItem","position":16,"name":"Push-up"},{"@type":"ListItem","position":17,"name":"Running"},{"@type":"ListItem","position":18,"name":"Shoulder Press"},{"@type":"ListItem","position":19,"name":"Squat"},{"@type":"ListItem","position":20,"name":"Wall Sit"}]}</script>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;800&display=swap">
+<style>
+:root{--bg:#ffffff;--card:#fff;--fg:#10281a;--mut:#4f6b58;--ac:#15803d;--ac2:#86d9a3;--bd:#cfe6d6;--onac:#fff;--soft:#f0faf3;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+
+
+:root[data-theme="dark"]{--bg:#0a1a11;--card:#12281b;--fg:#ecfbf1;--mut:#9cc7ab;--ac:#4ade80;--ac2:#1f6b3e;--bd:#1f3d2c;--onac:#05270f;--soft:#0f2217;color-scheme:dark}
+.top{display:flex;align-items:center;justify-content:space-between;gap:10px}#th{font-size:1.3rem;padding:4px 12px;margin-top:14px}
+*{box-sizing:border-box}html,body{margin:0}
+body{background:var(--bg);color:var(--fg);font:16px/1.5 Archivo,system-ui,sans-serif;padding:0 14px 40px;max-width:900px;margin:auto}
+h1{color:var(--ac);font-size:2.1rem;font-weight:800;margin:18px 0 2px;letter-spacing:-.02em}
+h2{font-size:1.15rem;margin:0 0 10px}
+.sub{color:var(--mut);margin:0 0 14px}
+.tabs{display:flex;gap:6px;margin:10px 0}
+button,input,select{font:inherit;color:inherit}
+.tab,.chip,.lt{border:1px solid var(--bd);background:var(--card);border-radius:20px;padding:6px 14px;cursor:pointer}
+.tab.on,.chip.on,.lt.on{background:var(--ac);border-color:var(--ac);color:var(--onac)}
+.dark-on .on{color:#0e1120}
+input,select{width:100%;padding:10px 12px;border:1px solid var(--bd);border-radius:8px;background:var(--card)}
+.row{display:flex;gap:6px;flex-wrap:wrap;margin:8px 0}
+.lt{padding:2px 9px;border-radius:6px;font-weight:600;font-size:.9rem}
+.lt[disabled]{opacity:.3;cursor:default}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:10px;margin-top:10px}
+.card{background:var(--card);border:1px solid var(--bd);border-radius:10px;padding:12px;text-align:left;cursor:pointer}
+.card b{display:block}.card span{color:var(--mut);font-size:.85rem}
+.panel{background:var(--card);border:1px solid var(--bd);border-radius:14px;padding:14px;margin:12px 0}
+canvas{width:100%;max-width:460px;display:block;margin:0 auto;background:var(--soft);border-radius:10px;touch-action:none}
+ol{padding-left:20px;margin:10px 0}
+.btn{background:var(--ac);color:var(--onac);border:0;border-radius:8px;padding:10px 16px;cursor:pointer;font-weight:600}
+.f{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.f label{font-size:.85rem;color:var(--mut)}
+.stat{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px}
+.stat div{flex:1;min-width:110px;background:var(--soft);border-radius:10px;padding:10px}
+.stat b{font-size:1.4rem;display:block}
+.lg{display:flex;justify-content:space-between;border-bottom:1px solid var(--bd);padding:8px 0;gap:8px}
+.x{background:none;border:0;color:var(--mut);cursor:pointer}
+.hid{display:none}
+#abtn{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));width:60px;height:60px;border-radius:50%;background:var(--ac);color:var(--onac);border:0;font-size:1.7rem;box-shadow:0 4px 16px rgba(0,0,0,.3);cursor:pointer;z-index:20}
+#awin{position:fixed;right:14px;bottom:calc(86px + env(safe-area-inset-bottom,0px));width:min(380px,calc(100vw - 28px));height:min(72vh,540px);display:none;flex-direction:column;background:var(--card);border:1px solid var(--bd);border-radius:16px;z-index:20;overflow:hidden;box-shadow:0 8px 30px rgba(0,0,0,.25)}
+#awin.on{display:flex}
+.ah{display:flex;justify-content:space-between;align-items:center;padding:10px 14px;background:var(--ac);color:var(--onac);font-weight:700}
+.ah button{background:none;border:0;color:inherit;font-size:1.3rem;cursor:pointer}
+#amsg{flex:1;overflow-y:auto;padding:10px}
+.bb{max-width:88%;padding:8px 12px;border-radius:14px;margin:6px 0;white-space:pre-wrap;font-size:.95rem}
+.bb.u{background:var(--ac);color:var(--onac);margin-left:auto}.bb.a{background:var(--soft)}
+#achips{display:flex;gap:6px;flex-wrap:wrap;padding:0 10px 6px}
+#achips button{font-size:.8rem;padding:4px 10px}
+.af{display:flex;gap:6px;padding:8px;border-top:1px solid var(--bd)}
+@media (prefers-reduced-motion:reduce){canvas{opacity:.95}}
+</style></head><body>
+<div class="top"><h1>FitVerse</h1><button id="th" class="chip" aria-label="Dark ya light mode badlo">🌙</button></div>
+<p class="sub">A se Z exercises, chalti hui animation ke saath. Apni fitness detail bhi yahin save karo.</p>
+<div class="tabs"><button class="tab on" id="t1">Exercises</button><button class="tab" id="t3">Run Tracker</button><button class="tab" id="t2">Meri Fitness</button></div>
+
+<section id="p1">
+ <div id="det" class="panel hid">
+  <h2 id="dn"></h2>
+  <canvas id="cv" width="720" height="600"></canvas>
+  <div class="row" style="justify-content:center"><button class="chip on" id="m2">2D</button><button class="chip" id="m3">3D (ghumane ke liye drag karo)</button></div>
+  <p class="sub" id="dm"></p><ol id="ds"></ol>
+  <button class="btn" id="dl">Workout log mein jodo</button>
+ </div>
+ <input id="q" type="search" placeholder="🔍 Likhna shuru karo, exercise aati jayengi (jaise s, sq, plank)">
+ <div class="row" id="mu"></div>
+ <div class="grid" id="gr"></div>
+</section>
+
+<section id="p3" class="hid"><style>.chip[disabled]{opacity:.4}#rst b{font-size:1.6rem}#rk{font-size:2.4rem!important}</style>
+ <div class="panel"><h2>Run tracker (GPS)</h2>
+  <div class="stat" id="rst"><div><b id="rk">0.00</b>kilometer</div><div><b id="rt">00:00</b>samay</div><div><b id="rp">--:--</b>pace (min/km)</div><div><b id="rs">0.0</b>speed (km/h)</div><div><b id="rc">0</b>kcal jale</div></div>
+  <div class="row" style="margin:14px 0"><button class="btn" id="rb">Run shuru karo</button><button class="chip" id="rs2" disabled>Stop aur save</button></div>
+  <p class="sub" id="rg">Bahar khule mein jao aur shuru karo. Pehli baar location allow karna padega. Run ke dauran screen on rakho.</p>
+  <canvas id="rc2" width="720" height="420"></canvas>
+ </div>
+ <div class="panel"><h2>Meri runs</h2><div id="rl"></div></div>
+</section>
+
+<section id="p2" class="hid">
+ <div class="panel"><h2>Meri detail</h2>
+  <div class="f">
+   <div><label>Naam</label><input id="pn"></div><div><label>Umar</label><input id="pa" type="number"></div>
+   <div><label>Gender</label><select id="pg"><option value="m">Male</option><option value="f">Female</option></select></div>
+   <div><label>Height (cm)</label><input id="ph" type="number"></div>
+   <div><label>Weight (kg)</label><input id="pw" type="number"></div>
+   <div><label>Activity</label><select id="pc"><option value="1.2">Kam</option><option value="1.375">Halki</option><option value="1.55" selected>Medium</option><option value="1.725">Zyada</option></select></div>
+   <div style="grid-column:1/3"><label>Goal</label><select id="pt"><option value="-400">Fat loss</option><option value="0">Fit rehna</option><option value="300">Muscle gain</option></select></div>
+  </div><p><button class="btn" id="ps">Save karo</button></p>
+  <div class="stat" id="st"></div>
+ </div>
+ <div class="panel"><h2>Workout log</h2>
+  <div class="f">
+   <div style="grid-column:1/3"><input id="ln" list="dl1" placeholder="Exercise ka naam"><datalist id="dl1"></datalist></div>
+   <div><label>Sets</label><input id="ls" type="number" value="3"></div><div><label>Reps</label><input id="lr" type="number" value="10"></div>
+   <div style="grid-column:1/3"><label>Weight (kg, optional)</label><input id="lw" type="number"></div>
+  </div><p><button class="btn" id="la">Log mein jodo</button></p>
+  <div id="lg"></div>
+ </div>
+</section>
+
+<footer style="margin:28px 0 70px;color:var(--mut);font-size:.85rem"><p>FitVerse mein Squat, Push-up, Plank, Lunge, Deadlift jaisi 20 exercises ki 2D aur 3D animation, GPS run tracker, BMI calculator aur AI fitness coach hai. Ye jaankari sirf general fitness ke liye hai, medical salah nahi. Chot ya bimari mein doctor se milo.</p></footer>
+<noscript><p>FitVerse ko chalane ke liye JavaScript on karo.</p></noscript>
+<button id="abtn" aria-label="AI coach se baat karo">🤖</button>
+<div id="awin"><div class="ah"><span>🤖 FitVerse AI Coach</span><button id="aclose" aria-label="Band karo">✕</button></div>
+ <div id="amsg"></div>
+ <div id="achips"><button class="chip" data-q="Mere liye aaj ka workout plan banao">Aaj ka workout</button><button class="chip" data-q="Meri profile ke hisaab se diet tips do">Diet tips</button><button class="chip" data-q="Running ke liye beginner tips do">Running tips</button></div>
+ <div class="af"><input id="ainp" placeholder="Apna sawal likho..."><button class="btn" id="asnd">Bhejo</button></div>
+</div>
+<script>
+// pose = [torso, upperArm, forearm, legA thigh, legA shin, legB thigh, legB shin] in degrees
+// Naya exercise jodne ke liye E array mein ek line add karo.
+const Z=[0,0,0,0,0,0,0];
+const E=[
+["Bench Press","Chest",[-90,180,180,120,0,120,0],[-90,120,180,120,0,120,0],"Bench par let jao, paer zameen par|Bar ko chest tak dheere laao|Seedha upar dhakelo"],
+["Bent-over Row","Back",[65,0,0,15,-10,15,-10],[65,-60,-5,15,-10,15,-10],"Ghutne halke mude, peeth seedhi, aage jhuko|Kohni ko peeche kheencho|Dheere neeche chhodo"],
+["Bicep Curl","Arms",Z,[0,8,150,0,0,0,0],"Seedhe khade ho, kohni body ke paas|Weight ko kandhe tak curl karo|Dheere neeche laao"],
+["Butt Kicks","Cardio",[5,50,130,0,-150,0,0],[5,50,130,0,0,0,-150],"Jagah par daudo|Eedi ko hip tak uthao|Dono paer baari baari se"],
+["Crunch","Core",[-95,120,170,130,10,130,10],[-55,120,170,130,10,130,10],"Peeth ke bal let jao, ghutne mude|Kandhe zameen se uthao|Pet ko kasko, dheere wapas"],
+["Deadlift","Back",[65,0,0,50,-25,50,-25],Z,"Weight zameen par, peeth seedhi|Hip aage kar ke seedhe khade ho|Control ke saath wapas neeche"],
+["Front Raise","Shoulders",Z,[0,90,90,0,0,0,0],"Dono haath saamne|Kandhe ki height tak uthao|Dheere neeche laao"],
+["Glute Bridge","Glutes",[-95,-90,-90,130,5,130,5],[-122,-90,-90,95,0,95,0],"Peeth ke bal, ghutne mude|Hip upar uthao jab tak seedhi line bane|Glutes kaso, phir neeche"],
+["Good Morning","Legs",[0,40,150,0,0,0,0],[75,40,150,10,-5,10,-5],"Haath sir ke peeche|Ghutne halke mude, hip peeche karte hue jhuko|Hamstring mein khinchav mehsoos kar ke wapas"],
+["High Knees","Cardio",[5,50,130,90,-5,0,0],[5,50,130,0,0,90,-5],"Jagah par daudo|Ghutna kamar tak uthao|Haath saath mein chalao"],
+["Leg Raise","Core",[-92,-90,-90,90,90,90,90],[-92,-90,-90,165,165,165,165],"Peeth ke bal let jao, paer seedhe|Dono paer upar uthao|Dheere neeche laao, kamar zameen se laga rahe"],
+["Lunge","Legs",Z,[0,0,0,85,-5,-25,-95],"Seedhe khade ho|Ek kadam aage lo, dono ghutne 90 degree tak|Wapas aao, doosra paer badlo"],
+["Mountain Climber","Cardio",[80,0,0,-80,-80,60,-30],[80,0,0,60,-30,-80,-80],"Plank position mein aao|Ghutna chest ki taraf lao|Tezi se paer badalte raho"],
+["Overhead Triceps Extension","Arms",[0,175,-20,0,0,0,0],[0,175,175,0,0,0,0],"Weight sir ke upar|Kohni mod ke weight peeche|Wapas seedha upar"],
+["Plank","Core",[82,0,90,-82,-82,-82,-82],[80,0,90,-80,-80,-80,-80],"Kohni kandhe ke neeche|Sir se eedi tak seedhi line|Pet kasa rakho, 30 se 60 second"],
+["Push-up","Chest",[82,0,0,-82,-82,-82,-82],[72,-70,10,-72,-72,-72,-72],"Haath kandhe se thode chaude|Seene ko zameen ke paas laao|Dhakelo, body seedhi rahe"],
+["Running","Cardio",[12,30,100,40,10,-35,-80],[12,30,100,-35,-80,40,10],"Halke aage jhuko|Kohni 90 degree par rakho|Saans ek lay mein"],
+["Shoulder Press","Shoulders",[0,90,180,0,0,0,0],[0,175,180,0,0,0,0],"Weight kandhe ki height par|Seedha sir ke upar dhakelo|Dheere wapas laao"],
+["Squat","Legs",[0,50,50,0,0,0,0],[35,80,80,100,-10,100,-10],"Paer kandhe jitne chaude|Hip peeche, jaise kursi par baith rahe ho|Eediyon se dhakelo aur khade ho jao"],
+["Wall Sit","Legs",[0,40,40,90,0,90,0],[0,40,40,88,0,88,0],"Deewar se peeth lagao|Ghutne 90 degree tak neeche|Is position mein ruko, 30 se 60 second"]
+].sort((a,b)=>a[0].localeCompare(b[0]));
+const $=s=>document.querySelector(s);
+const EM={"Bench Press":"🏋️","Bent-over Row":"🚣","Bicep Curl":"💪","Butt Kicks":"👟","Crunch":"🔥","Deadlift":"🏗️","Front Raise":"🙌","Glute Bridge":"🌉","Good Morning":"🌅","High Knees":"🐇","Leg Raise":"🦿","Lunge":"🚶","Mountain Climber":"⛰️","Overhead Triceps Extension":"🙆","Plank":"🧱","Push-up":"🤸","Running":"🏃","Shoulder Press":"🏆","Squat":"🦵","Wall Sit":"🪑"};
+const MU=["Sab",...new Set(E.map(e=>e[1]))];
+let mu="Sab",lt="",cur=null,m3=false,ur=0,down=false,t0=performance.now();
+
+function render(){
+  const q=$("#q").value.trim().toLowerCase();
+  $("#mu").innerHTML=MU.map(m=>`<button class="chip ${m==mu?"on":""}" data-m="${m}">${m}</button>`).join("");
+  const L=E.map((e,i)=>[e,i]).filter(([e])=>(mu=="Sab"||e[1]==mu)&&(e[0]+" "+e[1]).toLowerCase().includes(q)).sort((a,b)=>(b[0][0].toLowerCase().startsWith(q)-a[0][0].toLowerCase().startsWith(q)));
+  $("#gr").innerHTML=L.length?L.map(([e,i])=>`<button class="card" data-i="${i}"><b>${EM[e[0]]||"💪"} ${e[0]}</b><span>${e[1]}</span></button>`).join(""):"<p class='sub'>Kuch nahi mila. Koi aur naam ya muscle group try karo.</p>";
+}
+document.addEventListener("click",ev=>{
+  const b=ev.target.closest("button");if(!b)return;
+  if(b.dataset.m){mu=b.dataset.m;render()}
+  else if(b.dataset.l){lt=lt==b.dataset.l?"":b.dataset.l;render()}
+  else if(b.dataset.i!==undefined){cur=E[+b.dataset.i];$("#dn").textContent=(EM[cur[0]]||"💪")+" "+cur[0];$("#dm").textContent="Muscle: "+cur[1]+". Lal chamakta hissa wahi hai jahan zor lag raha hai. Chehre par mehnat bhi dikhti hai.";
+    $("#ds").innerHTML=cur[4].split("|").map(s=>`<li>${s}</li>`).join("");$("#det").classList.remove("hid");$("#det").scrollIntoView({behavior:"smooth"})}
+});
+$("#q").oninput=render;
+function setMode(v){m3=v;$("#m2").classList.toggle("on",!v);$("#m3").classList.toggle("on",v)}
+$("#m2").onclick=()=>setMode(false);$("#m3").onclick=()=>setMode(true);
+$("#dl").onclick=()=>{$("#ln").value=cur[0];show(2);$("#ln").focus()};
+
+// ---- skeleton animation ----
+const R=Math.PI/180,cv=$("#cv"),cx=cv.getContext("2d");
+function build(p){
+  const [t,a1,a2,l1,l2,m1,m2]=p.map(x=>x*R);
+  const v=(a,l)=>[Math.sin(a)*l,-Math.cos(a)*l];
+  const sh=[Math.sin(t)*50,Math.cos(t)*50],S=[];
+  S.push([[0,0,0],sh.concat(0),"b"]);
+  const head=[sh[0]+Math.sin(t)*27,sh[1]+Math.cos(t)*27,0];
+  S.push([sh.concat(0),head,"n"]);
+  for(const s of [-1,1]){
+    const A=[sh[0],sh[1],s*11],e=v(a1,30),E1=[A[0]+e[0],A[1]+e[1],A[2]],h=v(a2,28),H=[E1[0]+h[0],E1[1]+h[1],A[2]];
+    S.push([A,E1,"u"],[E1,H,"f"]);
+    const g=s>0?[l1,l2]:[m1,m2],P=[0,0,s*7],k=v(g[0],45),K=[k[0],k[1],P[2]],n=v(g[1],45),N=[K[0]+n[0],K[1]+n[1],P[2]],T=[N[0]+9,N[1],P[2]];
+    S.push([P,K,"t"],[K,N,"s"],[N,T,"o"]);
+  }
+  const all=S.flatMap(x=>[x[0],x[1]]).concat([head]);
+  const mx=all.reduce((a,p)=>a+p[0],0)/all.length,mn=Math.min(...all.map(p=>p[1]));
+  const f=p=>[p[0]-mx,p[1]-mn,p[2]];
+  return {S:S.map(s=>[f(s[0]),f(s[1]),s[2]]),head:f(head)};
+}
+function frame(now){
+  requestAnimationFrame(frame);
+  if(!cur||$("#det").classList.contains("hid")||$("#p1").classList.contains("hid"))return;
+  const k=.5-.5*Math.cos((now-t0)/1200*Math.PI),p=cur[2].map((a,i)=>a+(cur[3][i]-a)*k),{S,head}=build(p);
+  if(m3&&!down)ur+=.008;const r=m3?ur:0,c=Math.cos(r),s=Math.sin(r),sc=2.5;
+  const fg=getComputedStyle(cv).getPropertyValue("--fg"),ac=getComputedStyle(cv).getPropertyValue("--ac"),mut=getComputedStyle(cv).getPropertyValue("--mut");
+  const pr=q=>[360+(q[0]*c+q[2]*s)*sc,540-q[1]*sc,-q[0]*s+q[2]*c];
+  cx.clearRect(0,0,720,600);cx.strokeStyle=mut;cx.lineWidth=3;cx.beginPath();cx.moveTo(60,544);cx.lineTo(660,544);cx.stroke();
+  const skin="#d9a07a",hair="#2b1b14",D={u:[4.5,3.8,ac],f:[3.6,2.8,skin],t:[7.5,5.5,"#355e48"],s:[5,3.4,skin],o:[3.4,3,"#eceef5"],n:[3.2,3.2,skin]};
+  const hi={Arms:"uf",Shoulders:"u",Legs:"ts",Glutes:"t",Cardio:"ts",Chest:"b",Back:"b",Core:"b"}[cur[1]],ga=.2+.4*k;
+  const tap=(a,b,w1,w2,col)=>{const dx=b[0]-a[0],dy=b[1]-a[1],n=Math.hypot(dx,dy)||1,nx=-dy/n,ny=dx/n;cx.fillStyle=col;cx.beginPath();cx.moveTo(a[0]+nx*w1,a[1]+ny*w1);cx.lineTo(b[0]+nx*w2,b[1]+ny*w2);cx.lineTo(b[0]-nx*w2,b[1]-ny*w2);cx.lineTo(a[0]-nx*w1,a[1]-ny*w1);cx.closePath();cx.fill();cx.beginPath();cx.arc(a[0],a[1],w1,0,7);cx.moveTo(b[0]+w2,b[1]);cx.arc(b[0],b[1],w2,0,7);cx.fill()};
+  const L=S.map(x=>{const a=pr(x[0]),b=pr(x[1]);return{a,b,t:x[2],d:(a[2]+b[2])/2}}).sort((x,y)=>x.d-y.d);
+  cx.fillStyle="rgba(0,0,0,.13)";cx.beginPath();cx.ellipse(360,548,170,14,0,0,7);cx.fill();
+  for(const l of L){
+    cx.globalAlpha=Math.max(.65,Math.min(1,.82+l.d/120));
+    let w1,w2,col;if(l.t=="b"){const f=Math.abs(s);w1=(9+3*f)*sc;w2=(8+7*f)*sc;col=ac}else{[w1,w2,col]=D[l.t];w1*=sc;w2*=sc}
+    tap(l.a,l.b,w1,w2,col);
+    if(l.t=="f"){cx.fillStyle=skin;cx.beginPath();cx.arc(l.b[0],l.b[1],4.6*sc,0,7);cx.fill()}
+    if(hi.includes(l.t))tap(l.a,l.b,w1*.8,w2*.8,`rgba(255,40,60,${ga})`);
+  }
+  cx.globalAlpha=1;const h=pr(head),hr=26,fx=c,fd=-s,hx=h[0],hy=h[1];
+  cx.fillStyle=skin;cx.beginPath();cx.arc(hx,hy,hr,0,7);cx.fill();
+  cx.fillStyle=hair;cx.beginPath();
+  if(fd<-.35){cx.arc(hx,hy,hr,0,7)}else{cx.arc(hx,hy,hr,Math.PI,0);cx.closePath();cx.moveTo(hx,hy);cx.arc(hx,hy,hr,fx>=0?Math.PI*.5:Math.PI*1.5,fx>=0?Math.PI*1.5:Math.PI*2.5)}
+  cx.fill();
+  if(fd>=-.35){
+    const eyes=Math.abs(fx)>.4?[hx+fx*hr*.5]:[hx-9,hx+9],ey=hy-1;
+    for(const ex of eyes){cx.fillStyle="#1b1b1b";cx.beginPath();cx.arc(ex,ey,3.2,0,7);cx.fill();cx.strokeStyle=hair;cx.lineWidth=3;cx.beginPath();cx.moveTo(ex-5,ey-7-(k>.6?0:2));cx.lineTo(ex+5,ey-7-(k>.6?2:0));cx.stroke()}
+    const mx=hx+fx*hr*.35;cx.fillStyle="#7a2c2c";cx.strokeStyle="#7a2c2c";cx.lineWidth=2.5;cx.beginPath();
+    if(k>.6){cx.ellipse(mx,hy+12,6,4.5,0,0,7);cx.fill()}else{cx.arc(mx,hy+6,7,.2,Math.PI-.2);cx.stroke()}
+    if(k>.8){cx.fillStyle="#5fb3ff";cx.beginPath();cx.arc(hx+(fx>=0?-1:1)*hr*.85,hy-hr*.3,4,0,7);cx.fill()}
+  }
+}
+cv.onpointerdown=e=>{down=true;cv.setPointerCapture(e.pointerId);cv.lx=e.clientX};
+cv.onpointermove=e=>{if(down&&m3){ur+=(e.clientX-cv.lx)*.015;cv.lx=e.clientX}};
+cv.onpointerup=()=>down=false;
+requestAnimationFrame(frame);
+
+// ---- tabs & storage ----
+function show(n){for(const i of [1,2,3]){$("#p"+i).classList.toggle("hid",n!=i);$("#t"+i).classList.toggle("on",n==i)}}
+$("#t1").onclick=()=>show(1);$("#t2").onclick=()=>show(2);$("#t3").onclick=()=>show(3);
+const ld=(k,d)=>{try{return JSON.parse(localStorage.getItem(k))||d}catch(e){return d}};
+const sv=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}};
+let P=ld("fv_p",{}),G=ld("fv_l",[]);
+function stats(){
+  const w=+P.w,h=+P.h/100,a=+P.a;if(!w||!h||!a){$("#st").innerHTML="<p class='sub'>Detail bhar kar Save karo, BMI aur calories yahin dikhenge.</p>";return}
+  const b=w/(h*h),cat=b<18.5?"Kam weight":b<25?"Normal":b<30?"Zyada weight":"Obese";
+  const bmr=10*w+6.25*P.h-5*a+(P.g=="m"?5:-161),cal=Math.round(bmr*P.c+ +P.t);
+  $("#st").innerHTML=`<div><b>${b.toFixed(1)}</b>BMI, ${cat}</div><div><b>${cal}</b>kcal roz ka target</div><div><b>${Math.round(w*1.6)} g</b>protein roz</div>`;
+}
+$("#ps").onclick=()=>{P={n:$("#pn").value,a:$("#pa").value,g:$("#pg").value,h:$("#ph").value,w:$("#pw").value,c:$("#pc").value,t:$("#pt").value};sv("fv_p",P);stats()};
+function fill(){for(const [i,k] of [["pn","n"],["pa","a"],["pg","g"],["ph","h"],["pw","w"],["pc","c"],["pt","t"]])if(P[k]!==undefined)$("#"+i).value=P[k]}
+function logs(){
+  const wk=new Set(G.filter(x=>Date.now()-x.ts<6048e5).map(x=>x.d)).size;
+  $("#lg").innerHTML=(G.length?`<p class="sub">Is hafte ${wk} din workout kiya.</p>`:"<p class='sub'>Abhi koi workout log nahi hai. Upar se pehla jodo.</p>")+
+   G.slice().reverse().map((x,i)=>`<div class="lg"><span><b>${x.n}</b> ${x.s}x${x.r}${x.w?" @ "+x.w+" kg":""}<br><small class="sub">${x.d}</small></span><button class="x" data-del="${G.length-1-i}">Hatao</button></div>`).join("");
+}
+$("#la").onclick=()=>{const n=$("#ln").value.trim();if(!n)return;G.push({n,s:$("#ls").value,r:$("#lr").value,w:$("#lw").value,d:new Date().toLocaleDateString("hi-IN"),ts:Date.now()});sv("fv_l",G);logs()};
+$("#lg").onclick=e=>{const d=e.target.dataset.del;if(d===undefined)return;G.splice(+d,1);sv("fv_l",G);logs()};
+$("#dl1").innerHTML=E.map(e=>`<option value="${e[0]}">`).join("");
+// ---- GPS run tracker ----
+const fmt=ms=>{const s=Math.floor(ms/1e3),h=Math.floor(s/3600),m=Math.floor(s%3600/60);return(h?h+":":"")+String(m).padStart(2,"0")+":"+String(s%60).padStart(2,"0")};
+const pace=(ms,km)=>{if(km<.02)return"--:--";const t=Math.round(ms/1e3/km);return Math.floor(t/60)+":"+String(t%60).padStart(2,"0")};
+const hav=(a,b)=>{const r=Math.PI/180,x=(b[0]-a[0])*r,y=(b[1]-a[1])*r,q=Math.sin(x/2)**2+Math.cos(a[0]*r)*Math.cos(b[0]*r)*Math.sin(y/2)**2;return 12742e3*Math.asin(Math.sqrt(q))};
+let U={on:0,pa:0,pts:[],dist:0,el:0,lt:0,brk:0,w:null,i:null,wl:null},RN=ld("fv_r",[]);
+function rui(){
+  const km=U.dist/1000,h=U.el/36e5;
+  $("#rk").textContent=km.toFixed(2);$("#rt").textContent=fmt(U.el);$("#rp").textContent=pace(U.el,km);
+  $("#rs").textContent=h>0&&km>.02?(km/h).toFixed(1):"0.0";$("#rc").textContent=Math.round(1.036*(+P.w||70)*km);
+}
+function route(){
+  const c=$("#rc2"),x=c.getContext("2d"),q=U.pts,st=getComputedStyle(c),ac=st.getPropertyValue("--ac"),mut=st.getPropertyValue("--mut");
+  x.clearRect(0,0,720,420);
+  if(q.length<2){x.fillStyle=mut;x.font="26px sans-serif";x.textAlign="center";x.fillText(U.on?"GPS signal ka intezaar... chalna shuru karo":"Aapka route yahan dikhega",360,215);return}
+  const la=q.map(p=>p[0]),lo=q.map(p=>p[1]),m0=Math.min(...la),m1=Math.max(...la),n0=Math.min(...lo),n1=Math.max(...lo),k=Math.cos((m0+m1)/2*Math.PI/180);
+  const rx=Math.max((n1-n0)*k,1e-5),ry=Math.max(m1-m0,1e-5),sc=Math.min(640/rx,340/ry),ox=(720-rx*sc)/2,oy=(420-ry*sc)/2;
+  const f=p=>[ox+(p[1]-n0)*k*sc,420-oy-(p[0]-m0)*sc];
+  x.strokeStyle=ac;x.lineWidth=7;x.lineJoin=x.lineCap="round";x.beginPath();q.forEach((p,i)=>{const a=f(p);i?x.lineTo(a[0],a[1]):x.moveTo(a[0],a[1])});x.stroke();
+  const s=f(q[0]),e=f(q[q.length-1]);x.fillStyle="#2fb36b";x.beginPath();x.arc(s[0],s[1],11,0,7);x.fill();x.fillStyle="#e5484d";x.beginPath();x.arc(e[0],e[1],11,0,7);x.fill();
+}
+function pos(p){
+  const c=p.coords;$("#rg").textContent="GPS signal: ±"+Math.round(c.accuracy)+" m"+(c.accuracy>30?" (kamzor, khule mein jao)":" (achha)");
+  if(U.pa||c.accuracy>30)return;
+  const l=U.pts[U.pts.length-1];
+  if(l&&!U.brk){const d=hav(l,[c.latitude,c.longitude]),dt=Math.max((p.timestamp-l[2])/1e3,1);if(d<4||d/dt>12)return;U.dist+=d}
+  U.brk=0;U.pts.push([c.latitude,c.longitude,p.timestamp]);rui();route();
+}
+function tick(){const n=Date.now();if(!U.pa)U.el+=n-U.lt;U.lt=n;rui()}
+$("#rb").onclick=async()=>{
+  if(!U.on){
+    if(!navigator.geolocation){$("#rg").textContent="Is browser mein GPS nahi hai. Chrome ya Safari mein kholo.";return}
+    U={on:1,pa:0,pts:[],dist:0,el:0,lt:Date.now(),brk:0,w:null,i:null,wl:null};rui();route();
+    $("#rg").textContent="GPS dhundh rahe hain...";
+    U.w=navigator.geolocation.watchPosition(pos,e=>{$("#rg").textContent=e.code==1?"Location permission band hai. Browser ya phone settings mein allow karo. Agar phir bhi na chale to is page ko seedha Chrome ya Safari mein kholo.":"GPS signal nahi mil raha. Khule mein jao."},{enableHighAccuracy:true,maximumAge:0,timeout:20000});
+    U.i=setInterval(tick,1000);try{U.wl=await navigator.wakeLock.request("screen")}catch(e){}
+    $("#rb").textContent="Pause";$("#rs2").disabled=false;
+  }else if(!U.pa){U.pa=1;$("#rb").textContent="Resume"}
+  else{U.pa=0;U.brk=1;U.lt=Date.now();$("#rb").textContent="Pause"}
+};
+$("#rs2").onclick=()=>{
+  if(!U.on)return;navigator.geolocation.clearWatch(U.w);clearInterval(U.i);try{U.wl&&U.wl.release()}catch(e){}
+  const ok=U.dist>=20;if(ok){RN.push({d:new Date().toLocaleDateString("hi-IN"),km:U.dist/1000,ms:U.el,ts:Date.now()});sv("fv_r",RN)}
+  U.on=0;$("#rb").textContent="Nayi run shuru karo";$("#rs2").disabled=true;
+  $("#rg").textContent=ok?"Run save ho gayi. Shabaash!":"Run bahut chhoti thi (20 m se kam), isliye save nahi hui.";runs();
+};
+document.addEventListener("visibilitychange",async()=>{if(U.on&&!document.hidden){try{U.wl=await navigator.wakeLock.request("screen")}catch(e){}}});
+function runs(){
+  const tk=RN.reduce((a,r)=>a+r.km,0);
+  $("#rl").innerHTML=(RN.length?`<p class="sub">Total: ${tk.toFixed(2)} km, ${RN.length} runs</p>`:"<p class='sub'>Abhi koi run save nahi hui. Pehli run shuru karo.</p>")+
+   RN.slice().reverse().map((r,i)=>`<div class="lg"><span><b>${r.km.toFixed(2)} km</b> in ${fmt(r.ms)}<br><small class="sub">${r.d}, pace ${pace(r.ms,r.km)} min/km</small></span><button class="x" data-rd="${RN.length-1-i}">Hatao</button></div>`).join("");
+}
+$("#rl").onclick=e=>{const d=e.target.dataset.rd;if(d===undefined)return;RN.splice(+d,1);sv("fv_r",RN);runs()};
+// ---- AI coach ----
+let AI=null,H=[],busy=0,greeted=0;
+(async()=>{try{AI=window.claude&&await claude.use("sample")}catch(e){}if(!AI)$("#abtn").classList.add("hid")})();
+function addB(r,t){const d=document.createElement("div");d.className="bb "+r;d.textContent=t;$("#amsg").appendChild(d);$("#amsg").scrollTop=1e9;return d}
+const ctx=()=>"Tum FitVerse ke AI fitness coach ho. User ki bhasha mein (Hindi, Hinglish ya English) chhota, saral aur dosti bhara jawab do, 6 vakya se kam. Sirf fitness, exercise, diet, running aur recovery par madad karo. Chot, dard ya bimari ho to doctor se milne ko kaho. Khatarnak ya bahut kam calorie wali diet kabhi mat batao. App ki exercises: "+E.map(e=>e[0]).join(", ")+". User profile: umar "+(P.a||"?")+", height "+(P.h||"?")+" cm, weight "+(P.w||"?")+" kg, goal "+({"-400":"fat loss","0":"fit rehna","300":"muscle gain"}[P.t]||"?")+". Aakhri run: "+(RN.length?RN[RN.length-1].km.toFixed(2)+" km":"koi nahi")+".";
+async function ask(t){
+  t=(t||$("#ainp").value).trim();if(!t||busy||!AI)return;$("#ainp").value="";
+  addB("u",t);H.push({role:"user",content:t});
+  const el=addB("a","...");busy=1;
+  const h=H.slice(-7);while(h.length&&h[0].role!="user")h.shift();
+  const hist=h.map((m,i)=>i==0?{role:"user",content:ctx()+"\n\nUser: "+m.content}:m);
+  try{const r=await AI(hist,{cache:false,onText:x=>{el.textContent=x.text}});el.textContent=r.text;H.push({role:"assistant",content:r.text})}
+  catch(e){H.pop();el.textContent=e&&e.code=="not_granted"?"AI ki permission nahi mili. Dobara bhejo aur Allow dabao.":e&&e.code=="rate_limited"?"Bahut sawal ho gaye, thodi der baad try karo.":"AI abhi jawab nahi de paya. Thodi der baad try karo."}
+  busy=0;$("#amsg").scrollTop=1e9;
+}
+$("#abtn").onclick=()=>{$("#awin").classList.toggle("on");if(!greeted){greeted=1;addB("a","Namaste! Main FitVerse coach hoon. Workout, diet, running ya kisi exercise ke baare mein kuch bhi poochho.")}};
+$("#aclose").onclick=()=>$("#awin").classList.remove("on");
+$("#asnd").onclick=()=>ask();
+$("#ainp").onkeydown=e=>{if(e.key=="Enter")ask()};
+$("#achips").onclick=e=>{const q=e.target.dataset.q;if(q)ask(q)};
+function theme(d){document.documentElement.dataset.theme=d?"dark":"light";$("#th").textContent=d?"☀️":"🌙";sv("fv_th",d?"dark":"light")}
+$("#th").onclick=()=>{theme(document.documentElement.dataset.theme!="dark");route()};
+theme(ld("fv_th","light")=="dark");
+render();fill();stats();logs();runs();route();
+</script></body></html>
